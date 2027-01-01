@@ -42,4 +42,13 @@ I study BSc (Hons) Computing Science at Griffith College Dublin (graduating May 
 | | Project | What it does | Stack |
 | :---: | --- | --- | --- |
 | 🏋️ | **Gym Log**<br/>[Code](https://github.com/valm10/gymlog) · [Live](https://gymlogvercel.vercel.app) | Workout tracker with login, set and rep logging, a calendar of trained days and a rest timer | React Native, Expo, TypeScript, Supabase |
-| 🤖 |
+| 🤖 | **Cutoff**<br/>[Code](https://github.com/valm10/cutoff) | AI agent for ad budget allocation, built in 24 hours at the HackerRank Orchestrate hackathon. A deterministic engine does the maths and the LLM only explains | Python, Claude API, SQLite |
+| ⚽ | **Gas**<br/>[Code](https://github.com/valm10/Android-Project-3143310) | Android app that calculates football metrics such as distance, peak speed and sprints from phone GPS and sensors | Kotlin |
+
+---
+
+<div align="center">
+
+📫 **vitorlopesmed@gmail.com**
+
+</div>
