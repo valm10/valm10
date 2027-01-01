@@ -12,7 +12,7 @@
 
 ## 👋 About
 
-I study BSc (Hons) Computing Science at Griffith College Dublin (graduating May 2027) and work as a software developer at CI Ireland. I'm looking for a graduate software engineer role in Dublin from June 2027.
+I study BSc (Hons) Computing Science at Griffith College Dublin (graduating May 2027) and work as a software developer at CI Ireland. I'm looking for a graduate software engineer role in Dublin from June 2027. I speak Portuguese (native), English (fluent) and Spanish (intermediate).
 
 ## 🛠️ Languages
 
@@ -37,12 +37,22 @@ I study BSc (Hons) Computing Science at Griffith College Dublin (graduating May 
 </table>
 </div>
 
+## 🧰 Frameworks and tools
+
+| | |
+| --- | --- |
+| **Web and mobile** | React, React Native, Expo, Next.js, Jetpack Compose, Node.js, Laravel, Alpine.js |
+| **Databases** | MySQL, PostgreSQL, MongoDB, SQLite, Supabase, Room |
+| **AI** | Claude API, LLM agents, PyTorch, OpenCV, Streamlit |
+| **Testing and CI** | Jest, Playwright, PHPUnit, GitHub Actions, ESLint, Prettier |
+| **Tools** | Git, Docker, Linux, Vercel, EAS, Raspberry Pi |
+
 ## 🚀 Projects
 
 | | Project | What it does | Stack |
 | :---: | --- | --- | --- |
 | 🏋️ | **Gym Log**<br/>[Code](https://github.com/valm10/gymlog) · [Live](https://gymlogvercel.vercel.app) | Workout tracker with login, set and rep logging, a calendar of trained days and a rest timer | React Native, Expo, TypeScript, Supabase |
-| 🤖 | **Cutoff**<br/>[Code](https://github.com/valm10/cutoff) | AI agent for ad budget allocation, built in 24 hours at the HackerRank Orchestrate hackathon. A deterministic engine does the maths and the LLM only explains | Python, Claude API, SQLite |
+| 🤖 | **Cutoff**<br/>[Code](https://github.com/valm10/ad-budget-agent-hackathon) | AI agent for ad budget allocation, built in 24 hours at the HackerRank Orchestrate hackathon. A deterministic engine does the maths and the LLM only explains | Python, Claude API, SQLite |
 | ⚽ | **Gas**<br/>[Code](https://github.com/valm10/Android-Project-3143310) | Android app that calculates football metrics such as distance, peak speed and sprints from phone GPS and sensors | Kotlin |
 
 ---
