@@ -1,12 +1,6 @@
 [<h1 align="center">Hi, I'm Vitor Lopes 👋</h1>
 <h3 align="center">Final-year Computing Science student in Dublin. Software developer at CI Ireland, growing towards cloud and AI.</h3>
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=valm10&show_icons=true&include_all_commits=true&count_private=true&theme=dracula&hide_border=false" height="150" alt="GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=valm10&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false" height="150" alt="Top languages" />
-</div>
-
-
 Hi, I'm Vitor Lopes 👋
 About me
 
